@@ -1,4 +1,4 @@
-# AgentSphere – Simple Frontend + Backend CRUD Prototype
+# AgentSphere
 
 ## Run locally
 1. Install Node.js 18 or newer.
